@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+mlruns/
+mlflow.db
+splits.pkl
+processed_data.csv
+model_rf.pkl
+model_xgb.pkl
+model_lgb.pkl
+model_nn_best.pt
+model_nn_meta.pkl
+model_ridge_regression.pkl
+model_lasso_regression.pkl
+model_xgboost_tuned.pkl
+model_lightgbm_tuned.pkl
+energy_data.csv
+*.png
